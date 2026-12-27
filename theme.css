@@ -2334,13 +2334,11 @@ body .markdown-rendered ol ol ol ol > li {
 .theme-light :is(li.task-list-item[data-task="x"], li.task-list-item[data-task="X"], .HyperMD-task-line[data-task="x"], .HyperMD-task-line[data-task="X"]) {
     color: #5a9e2f;
     text-decoration: line-through;
-    text-decoration-color: #5a9e2f;
 }
 
 .theme-dark :is(li.task-list-item[data-task="x"], li.task-list-item[data-task="X"], .HyperMD-task-line[data-task="x"], .HyperMD-task-line[data-task="X"]) {
     color: var(--fa-text-accent);
     text-decoration: line-through;
-    text-decoration-color: var(--fa-text-accent);
 }
 
 /* Custom checkbox icons (Reading View puts data-task on <li>; Live Preview puts it on <input>) */
@@ -2785,23 +2783,22 @@ body.styled-scrollbars:not(.is-mobile) ::-webkit-scrollbar-thumb:hover {
 /* =======================================================
    11. MATHJAX / KATEX SPACING & PROTECTION
    ======================================================= */
-mjx-container {
+.math > * {
     overflow: visible;
     line-height: normal;
 }
 
-mjx-container[display="true"] {
+.math-block > [display="true"] {
     display: block;
     margin: 1.15em 0;
     overflow: visible;
 }
 
-.math-block+.math-block,
-mjx-container[display="true"]+mjx-container[display="true"] {
+.math-block+.math-block {
     margin-top: 1.35em;
 }
 
-mjx-container svg,
+.math svg,
 .katex,
 .katex-display,
 .katex .sqrt,
@@ -3027,9 +3024,7 @@ body.is-mobile .mobile-navbar-action svg.svg-icon:is(.lucide-menu, .lucide-align
 
 /* Mobile tab list — keep live tab count number inside a glassy Aero square */
 body.is-mobile .mobile-navbar-action[aria-label*="Tab" i]:not([aria-label*="New" i]) svg,
-body.is-mobile .mobile-navbar-action:nth-last-child(2):not(:has(.lucide-arrow-left, .lucide-chevron-left, .lucide-arrow-right, .lucide-chevron-right, .lucide-search, .lucide-plus, .lucide-menu, .lucide-align-justify)) svg,
 body.is-mobile .mobile-navbar-tabs-icon svg,
-body.is-mobile .mobile-navbar-action .mobile-navbar-tabs-icon:not(:has(svg)),
 body.is-mobile .mobile-navbar-tabs-count {
     width: 20px;
     height: 20px;
@@ -3042,15 +3037,12 @@ body.is-mobile .mobile-navbar-tabs-count {
 }
 
 body.is-mobile .mobile-navbar-action[aria-label*="Tab" i]:not([aria-label*="New" i]) svg :is(rect, path),
-body.is-mobile .mobile-navbar-action:nth-last-child(2):not(:has(.lucide-arrow-left, .lucide-chevron-left, .lucide-arrow-right, .lucide-chevron-right, .lucide-search, .lucide-plus, .lucide-menu, .lucide-align-justify)) svg :is(rect, path),
 body.is-mobile .mobile-navbar-tabs-icon svg :is(rect, path) {
     display: none;
 }
 
 body.theme-dark.is-mobile .mobile-navbar-action[aria-label*="Tab" i]:not([aria-label*="New" i]) svg,
-body.theme-dark.is-mobile .mobile-navbar-action:nth-last-child(2):not(:has(.lucide-arrow-left, .lucide-chevron-left, .lucide-arrow-right, .lucide-chevron-right, .lucide-search, .lucide-plus, .lucide-menu, .lucide-align-justify)) svg,
 body.theme-dark.is-mobile .mobile-navbar-tabs-icon svg,
-body.theme-dark.is-mobile .mobile-navbar-action .mobile-navbar-tabs-icon:not(:has(svg)),
 body.theme-dark.is-mobile .mobile-navbar-tabs-count {
     border-color: #7cbfff;
     background: linear-gradient(180deg, rgba(96, 178, 255, 0.9) 0%, rgba(48, 128, 235, 0.88) 50%, rgba(24, 88, 196, 0.94) 100%);
