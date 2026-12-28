@@ -174,6 +174,9 @@ body {
     --fa-ic-info: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3ClinearGradient id='ib' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%2359c8ff'/%3E%3Cstop offset='0.5' stop-color='%231c8ee0'/%3E%3Cstop offset='1' stop-color='%230c4f9e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='12' cy='12' r='10' fill='url(%23ib)' stroke='%23093c78' stroke-width='1.3'/%3E%3Ccircle cx='12' cy='7.4' r='1.7' fill='%23ffffff'/%3E%3Crect x='10.4' y='10.4' width='3.2' height='7.6' rx='1.6' fill='%23ffffff'/%3E%3C/svg%3E");
     --fa-ic-group: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%2378d8ff'/%3E%3Cstop offset='0.5' stop-color='%232494e8'/%3E%3Cstop offset='1' stop-color='%230e54a8'/%3E%3C/linearGradient%3E%3ClinearGradient id='g2' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='1' stop-color='%23bfe6ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='2.8' y='4.2' width='18.4' height='6.4' rx='2.4' fill='url(%23g1)' stroke='%230a3c78' stroke-width='1.2'/%3E%3Crect x='2.8' y='13.4' width='18.4' height='6.4' rx='2.4' fill='url(%23g2)' stroke='%231b6cb0' stroke-width='1.3'/%3E%3C/svg%3E");
     --fa-ic-filter: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3ClinearGradient id='fl' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%2374d4ff'/%3E%3Cstop offset='0.5' stop-color='%232398eb'/%3E%3Cstop offset='1' stop-color='%230e54a8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='2.5' y='4.6' width='19' height='3.4' rx='1.7' fill='url(%23fl)' stroke='%230a3c78' stroke-width='1'/%3E%3Crect x='5.8' y='10.3' width='12.4' height='3.4' rx='1.7' fill='url(%23fl)' stroke='%230a3c78' stroke-width='1'/%3E%3Crect x='9' y='16' width='6' height='3.4' rx='1.7' fill='url(%23fl)' stroke='%230a3c78' stroke-width='1'/%3E%3C/svg%3E");
+    --fa-ic-board-view: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3ClinearGradient id='bv' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%236ad4ff'/%3E%3Cstop offset='0.55' stop-color='%231c8ee0'/%3E%3Cstop offset='1' stop-color='%230c4f9e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M4 7.5V5.5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2M4 16.5v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2' fill='none' stroke='%231b6cb0' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M3.8 12s3.3-4.2 8.2-4.2 8.2 4.2 8.2 4.2-3.3 4.2-8.2 4.2-8.2-4.2-8.2-4.2z' fill='%23eef8ff' stroke='%231b6cb0' stroke-width='1.4' stroke-linejoin='round'/%3E%3Ccircle cx='12' cy='12' r='2.8' fill='url(%23bv)' stroke='%230a3c78' stroke-width='.9'/%3E%3Ccircle cx='12' cy='12' r='1.1' fill='%230a2540'/%3E%3Ccircle cx='11.1' cy='11.1' r='.8' fill='%23ffffff'/%3E%3C/svg%3E");
+    --fa-ic-kanban-board: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3ClinearGradient id='kb' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='1' stop-color='%23cfeaff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='2.5' y='3.5' width='19' height='17' rx='3' fill='url(%23kb)' stroke='%231b6cb0' stroke-width='1.4'/%3E%3Crect x='5' y='6.5' width='3.6' height='10.5' rx='1.2' fill='%232c8ce0' stroke='%230e54a8' stroke-width='.8'/%3E%3Crect x='10.2' y='6.5' width='3.6' height='6.5' rx='1.2' fill='%2359cc2b' stroke='%231d660c' stroke-width='.8'/%3E%3Crect x='15.4' y='6.5' width='3.6' height='8.5' rx='1.2' fill='%23f5a623' stroke='%23995700' stroke-width='.8'/%3E%3C/svg%3E");
+    --fa-ic-home: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3ClinearGradient id='hmw' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='1' stop-color='%23d4ecff'/%3E%3C/linearGradient%3E%3ClinearGradient id='hmr' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%2366ccff'/%3E%3Cstop offset='0.55' stop-color='%23218ce0'/%3E%3Cstop offset='1' stop-color='%230e54a8'/%3E%3C/linearGradient%3E%3ClinearGradient id='hmd' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffc857'/%3E%3Cstop offset='1' stop-color='%23d97706'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M5 11.2v8.8a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 20v-8.8L12 5.2z' fill='url(%23hmw)' stroke='%231b6cb0' stroke-width='1.4' stroke-linejoin='round'/%3E%3Crect x='9.8' y='14.2' width='4.4' height='7.3' rx='1' fill='url(%23hmd)' stroke='%238c4a00' stroke-width='1'/%3E%3Ccircle cx='13' cy='18' r='.65' fill='%23fff3c4'/%3E%3Cpath d='M2.4 11.8L12 3.3l9.6 8.5-1.5 1.6L12 6.2l-8.1 7.2z' fill='url(%23hmr)' stroke='%230a3c78' stroke-width='1.1' stroke-linejoin='round'/%3E%3C/svg%3E");
     --fa-ic-meeples: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 52'%3E%3Cdefs%3E%3CradialGradient id='pb' cx='50%25' cy='82%25' r='78%25'%3E%3Cstop offset='0' stop-color='%23ffd6ee'/%3E%3Cstop offset='0.38' stop-color='%23ff2a9d'/%3E%3Cstop offset='0.72' stop-color='%23a6158f'/%3E%3Cstop offset='1' stop-color='%234c0f82'/%3E%3C/radialGradient%3E%3CradialGradient id='ph' cx='50%25' cy='80%25' r='78%25'%3E%3Cstop offset='0' stop-color='%23ffe6f5'/%3E%3Cstop offset='0.38' stop-color='%23ff2a9d'/%3E%3Cstop offset='0.75' stop-color='%23991487'/%3E%3Cstop offset='1' stop-color='%23430e73'/%3E%3C/radialGradient%3E%3CradialGradient id='gb' cx='50%25' cy='82%25' r='78%25'%3E%3Cstop offset='0' stop-color='%23eaffaa'/%3E%3Cstop offset='0.4' stop-color='%239cf048'/%3E%3Cstop offset='0.72' stop-color='%2333b042'/%3E%3Cstop offset='1' stop-color='%23167058'/%3E%3C/radialGradient%3E%3CradialGradient id='gh' cx='50%25' cy='80%25' r='78%25'%3E%3Cstop offset='0' stop-color='%23f2ffc4'/%3E%3Cstop offset='0.4' stop-color='%239ef048'/%3E%3Cstop offset='0.75' stop-color='%232ea840'/%3E%3Cstop offset='1' stop-color='%23146b54'/%3E%3C/radialGradient%3E%3ClinearGradient id='sh' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff' stop-opacity='.88'/%3E%3Cstop offset='1' stop-color='%23ffffff' stop-opacity='.06'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg transform='translate(34 0)'%3E%3Cpath d='M7 45c-4.2-1-4.2-9.5 0-16 3.2-4.8 7.8-6.8 12-6.8h7.5c4.2 0 8.8 2 12 6.8 4.2 6.5 4.2 15 0 16 0 2.6-6.8 4.8-15.75 4.8S7 47.6 7 45z' fill='url(%23pb)' stroke='%23140a6e' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M9.8 43.8c4.2 2.4 21.8 2.4 26 0' fill='none' stroke='%23fff2fa' stroke-width='1.6' stroke-linecap='round' opacity='.85'/%3E%3Cellipse cx='22.8' cy='28' rx='7.5' ry='4.4' fill='url(%23sh)' opacity='.78'/%3E%3Ccircle cx='22.8' cy='14.5' r='10.8' fill='url(%23ph)' stroke='%23140a6e' stroke-width='2.2'/%3E%3Cellipse cx='22.8' cy='10' rx='6.1' ry='3.7' fill='url(%23sh)'/%3E%3Cpath d='M15.4 19.6c2.8 3 12 3 14.8 0' fill='none' stroke='%23fff2fa' stroke-width='1.4' stroke-linecap='round' opacity='.85'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M7 45c-4.2-1-4.2-9.5 0-16 3.2-4.8 7.8-6.8 12-6.8h7.5c4.2 0 8.8 2 12 6.8 4.2 6.5 4.2 15 0 16 0 2.6-6.8 4.8-15.75 4.8S7 47.6 7 45z' fill='url(%23gb)' stroke='%230a5296' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M9.8 43.8c4.2 2.4 21.8 2.4 26 0' fill='none' stroke='%23f4ffe0' stroke-width='1.6' stroke-linecap='round' opacity='.85'/%3E%3Cellipse cx='22.8' cy='28' rx='7.5' ry='4.4' fill='url(%23sh)' opacity='.78'/%3E%3Ccircle cx='22.8' cy='14.5' r='10.8' fill='url(%23gh)' stroke='%230a5296' stroke-width='2.2'/%3E%3Cellipse cx='22.8' cy='10' rx='6.1' ry='3.7' fill='url(%23sh)'/%3E%3Cpath d='M15.4 19.6c2.8 3 12 3 14.8 0' fill='none' stroke='%23f4ffe0' stroke-width='1.4' stroke-linecap='round' opacity='.85'/%3E%3C/g%3E%3C/svg%3E");
 }
 
@@ -1123,7 +1126,9 @@ input[type].prompt-input:focus {
 :is(.workspace-tab-header-inner-icon, .side-dock-ribbon-action)>svg.svg-icon:is(.lucide-folder-closed, .lucide-search, .lucide-bookmark, .lucide-list, .lucide-tags, .links-coming-in, .links-going-out, .lucide-archive, .lucide-file-search, .lucide-git-fork, .lucide-layout-dashboard, .lucide-calendar, .lucide-files, .lucide-terminal, .lucide-layout-list, .lucide-file-pen, .lucide-file-pen-line, .lucide-file-edit, .lucide-footnotes),
 .workspace-tab-header:is([data-type="markdown"], [data-type="pdf"], [data-type="image"], [data-type="video"], [data-type="audio"], [data-type="canvas"], [data-type="bases"], [data-type="graph"], [data-type="localgraph"], [data-type="kanban"], [data-type="empty"]) .workspace-tab-header-inner-icon>svg.svg-icon,
 .workspace-tab-header-inner-icon>svg.svg-icon:is(.lucide-file, .lucide-file-text, .lucide-image, .lucide-file-image, .lucide-film, .lucide-video, .lucide-file-video, .lucide-music, .lucide-file-audio, .lucide-volume-2, .lucide-file-code, .lucide-code, .lucide-globe, .lucide-database, .lucide-table, .lucide-file-plus),
-.side-dock-ribbon-action:is([aria-label="Insert template"], [aria-label="Open command palette"])>svg.svg-icon,
+.side-dock-ribbon-action:is([aria-label="Insert template"], [aria-label="Open command palette"], [aria-label="Open homepage" i], [aria-label="Create new board" i])>svg.svg-icon,
+.side-dock-ribbon-action#nv-homepage-icon>svg.svg-icon,
+.side-dock-ribbon-action>svg.svg-icon:is(.lucide-house, .lucide-trello),
 .workspace-tab-header[aria-label="Footnotes"] .workspace-tab-header-inner-icon>svg.svg-icon,
 .sidebar-toggle-button:is(.mod-left, .mod-right, .mod-secondary) svg.svg-icon,
 .workspace-sidedock-vault-profile .clickable-icon:is([aria-label*="Settings" i], [aria-label*="Options" i], [aria-label*="Help" i], [data-tooltip*="Help" i])>svg.svg-icon,
@@ -1147,7 +1152,9 @@ input[type].prompt-input:focus {
 :is(.workspace-tab-header-inner-icon, .side-dock-ribbon-action)>svg.svg-icon:is(.lucide-folder-closed, .lucide-search, .lucide-bookmark, .lucide-list, .lucide-tags, .links-coming-in, .links-going-out, .lucide-archive, .lucide-file-search, .lucide-git-fork, .lucide-layout-dashboard, .lucide-calendar, .lucide-files, .lucide-terminal, .lucide-layout-list, .lucide-file-pen, .lucide-file-pen-line, .lucide-file-edit, .lucide-footnotes)>*,
 .workspace-tab-header:is([data-type="markdown"], [data-type="pdf"], [data-type="image"], [data-type="video"], [data-type="audio"], [data-type="canvas"], [data-type="bases"], [data-type="graph"], [data-type="localgraph"], [data-type="kanban"], [data-type="empty"]) .workspace-tab-header-inner-icon>svg.svg-icon>*,
 .workspace-tab-header-inner-icon>svg.svg-icon:is(.lucide-file, .lucide-file-text, .lucide-image, .lucide-file-image, .lucide-film, .lucide-video, .lucide-file-video, .lucide-music, .lucide-file-audio, .lucide-volume-2, .lucide-file-code, .lucide-code, .lucide-globe, .lucide-database, .lucide-table, .lucide-file-plus)>*,
-.side-dock-ribbon-action:is([aria-label="Insert template"], [aria-label="Open command palette"])>svg.svg-icon>*,
+.side-dock-ribbon-action:is([aria-label="Insert template"], [aria-label="Open command palette"], [aria-label="Open homepage" i], [aria-label="Create new board" i])>svg.svg-icon>*,
+.side-dock-ribbon-action#nv-homepage-icon>svg.svg-icon>*,
+.side-dock-ribbon-action>svg.svg-icon:is(.lucide-house, .lucide-trello)>*,
 .workspace-tab-header[aria-label="Footnotes"] .workspace-tab-header-inner-icon>svg.svg-icon>*,
 .sidebar-toggle-button:is(.mod-left, .mod-right, .mod-secondary) svg.svg-icon>*,
 .workspace-sidedock-vault-profile .clickable-icon:is([aria-label*="Settings" i], [aria-label*="Options" i], [aria-label*="Help" i], [data-tooltip*="Help" i])>svg.svg-icon>*,
@@ -1224,6 +1231,29 @@ input[type].prompt-input:focus {
 :is(.workspace-tab-header-inner-icon, .side-dock-ribbon-action)>svg.svg-icon.lucide-terminal,
 .side-dock-ribbon-action[aria-label="Open command palette"]>svg.svg-icon {
     background-image: var(--fa-ic-terminal);
+}
+
+.side-dock-ribbon-action#nv-homepage-icon>svg.svg-icon,
+.side-dock-ribbon-action[aria-label="Open homepage" i]>svg.svg-icon,
+.side-dock-ribbon-action>svg.svg-icon.lucide-house {
+    background-image: var(--fa-ic-home);
+}
+
+.side-dock-ribbon-action[aria-label="Create new board" i]::before {
+    content: "";
+    display: block;
+    width: 18px;
+    height: 18px;
+    background: center / 18px 18px no-repeat var(--fa-ic-kanban-board);
+}
+
+.side-dock-ribbon-action[aria-label="Create new board" i]>svg,
+.side-dock-ribbon-action>svg.svg-icon.lucide-trello {
+    background-image: var(--fa-ic-kanban-board);
+}
+
+.side-dock-ribbon-action[aria-label="Create new board" i]>svg {
+    display: none;
 }
 
 :is(.workspace-tab-header-inner-icon, .side-dock-ribbon-action)>svg.svg-icon:is(.lucide-file-pen, .lucide-file-pen-line, .lucide-file-edit, .lucide-footnotes),
@@ -3212,7 +3242,12 @@ body.is-phone .tasks-modal .tasks-modal-dates-section :is(input, .tasks-modal-pa
     background-image: var(--fa-ic-search);
 }
 
-.workspace-leaf-content[data-type="kanban"] .view-action:is([aria-label*="settings" i], [aria-label*="Board" i]) svg.svg-icon,
+.workspace-leaf-content[data-type="kanban"] .view-action[aria-label*="Board view" i] svg.svg-icon,
+.workspace-leaf-content[data-type="kanban"] .view-action svg.svg-icon.lucide-view {
+    background-image: var(--fa-ic-board-view);
+}
+
+.workspace-leaf-content[data-type="kanban"] .view-action[aria-label*="settings" i] svg.svg-icon,
 .workspace-leaf-content[data-type="kanban"] .view-action svg.svg-icon.lucide-settings {
     background-image: var(--fa-ic-settings);
 }
@@ -3419,8 +3454,13 @@ body.fa-hide-meeples.is-tablet .workspace-drawer-header-left {
 
 /* Return all custom theme icons to Obsidian defaults */
 body.fa-default-icons .nav-folder-title-content::before,
-body.fa-default-icons .nav-file-title-content::before {
+body.fa-default-icons .nav-file-title-content::before,
+body.fa-default-icons .side-dock-ribbon-action[aria-label="Create new board" i]::before {
     display: none;
+}
+
+body.fa-default-icons .side-dock-ribbon-action[aria-label="Create new board" i]>svg {
+    display: revert;
 }
 
 body.fa-default-icons :is(.workspace-tab-header-inner-icon, .side-dock-ribbon-action, .nav-buttons-container .clickable-icon, .workspace-tab-header-new-tab .clickable-icon, .workspace-tab-header-tab-list .clickable-icon, .view-header-nav-buttons .clickable-icon, .view-action, .sidebar-toggle-button, .workspace-sidedock-vault-profile .clickable-icon, .graph-controls .clickable-icon, .graph-controls .graph-controls-button.mod-open, .canvas-controls .clickable-icon, .canvas-controls .canvas-control-item, .mobile-navbar-action, .mobile-navbar-tabs-icon, [class*="bases-"], :is(.backlink-pane, [data-type="backlink"], [data-type="outgoing-link"], [data-type="outline"], .outline) .nav-buttons-container .clickable-icon) svg.svg-icon {
