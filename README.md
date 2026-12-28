@@ -3,12 +3,12 @@ The notes you were promised.
 Skeuomorphic is an Obsidian theme based on Frutiger Aero/Dark Aero/Web 2.0/Skeuomorphism aesthetics, mostly attributed to the 2000s and early 2010s. This theme tries to be anti-minimalist by design, but a few things can be removed or changed using the [Style Settings](https://github.com/community-archive/obsidian-style-settings) plugin. 
 
 # Features 
-Most Obsidian core features have been updated with this theme. The only other plugin supported so far is [Kanban](https://github.com/community-archive/obsidian-kanban) but more may be added.
+Most Obsidian core features have been updated with this theme. The only other plugins supported so far are [Kanban](https://github.com/community-archive/obsidian-kanban) and [Homepage](https://community.obsidian.md/plugins/homepage) but more may be added.
 
 Custom theme colors, SVG icons, fonts, highlights, linebreaks, callouts, blockquotes, ordered and unordered lists, extended task states, code blocks, tables, mermaid diagrams, and embedding are all featured.
 MathJax/LaTeX/KaTeX as well as most things in the application settings are left untouched in order to prevent any issues for users on those two fronts.
 Dark and Light mode are both supported, with light mode being more aesthetically inspired to Frutiger Aero and dark mode being more aesthetically inspired by Dark Aero.
-Windows, MacOS, mobile, and iPad are all supported.
+Windows, MacOS, mobile, and iPad are all supported. Translucency on macOS is not supported by this theme.
 
 # Examples
 
