@@ -11,7 +11,7 @@ Dark and Light mode are both supported, with light mode being more aesthetically
 Windows, MacOS, mobile, and iPad are all supported. Translucency on macOS is not supported by this theme.
 
 # Suggestions & Requests
-If you have a suggestion or request for a theme that does not fall under what would be considered a bug or issue, please submit them in the [Feature Requests discussion post](https://github.com/likemusicwithh/Web2-FrutigerAero-Skeuomorphic/discussions/1). This theme is primarily made to fit my personal use and as such, many plugins and features on Obsidian are likely not updated. I plan to update most core features of Obsidian as I find them, and certain plugins will be updated upon requests or as I find them more useful to myself.
+If you have a suggestion or request for the theme that does not fall under what would be considered a bug or issue, please submit them in the [Feature Requests discussion post](https://github.com/likemusicwithh/Web2-FrutigerAero-Skeuomorphic/discussions/1). This theme is primarily made to fit my personal use and as such, many plugins and features on Obsidian are likely not updated. I plan to update most core features of Obsidian as I find them, and certain plugins will be updated upon requests or as I find them more useful to myself.
 
 If you find a bug, issue, or apparent unintended behavior in the theme, please open a [New Issue](https://github.com/likemusicwithh/Web2-FrutigerAero-Skeuomorphic/issues) as you would normally. I will try to address these as quickly as I am able.
 
