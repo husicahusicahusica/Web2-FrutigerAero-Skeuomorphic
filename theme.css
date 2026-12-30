@@ -3073,13 +3073,9 @@ body.is-tablet .mod-root .workspace-tab-header-container::after {
 
 /* Tablet layout — keep pinned & unpinned drawers aligned to safe-area working height */
 body.is-tablet .workspace-drawer {
-    margin-top: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
-    margin-bottom: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
-    height: calc(100% - var(--safe-area-inset-top, env(safe-area-inset-top, 0px)) - var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)));
     box-sizing: border-box;
     border-radius: 14px;
     border: 1px solid var(--fa-edge);
-    overflow: hidden;
 }
 
 body.is-tablet .workspace-drawer:is(.mod-left, .mod-right):not(.is-pinned) {
@@ -3091,11 +3087,17 @@ body.is-tablet .workspace-drawer:is(.mod-left, .mod-right):not(.is-pinned) {
     margin-bottom: 0;
     height: auto;
     max-height: calc(100% - var(--safe-area-inset-top, env(safe-area-inset-top, 0px)) - var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)) - 12px);
+    overflow: hidden;
 }
 
 body.is-tablet .workspace-drawer.is-pinned {
+    margin-top: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+    margin-bottom: 0;
+    height: auto;
+    align-self: stretch;
     border-radius: 0;
     box-shadow: none;
+    overflow: visible;
 }
 
 body.is-tablet .workspace-drawer:is(.mod-left, .mod-right),
